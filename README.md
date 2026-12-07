@@ -40,7 +40,6 @@ SQL I used: SELECT, WHERE, GROUP BY, ORDER BY, LIMIT, COUNT, ROUND, JOIN and one
 - Some titles list several countries. I used the first one.
 - 3 ratings were really movie lengths (66 min, 74 min, 84 min). I left them out of the rating charts and the rating query.
 - All the genres of a title were in one cell. I split them into their own rows so I could count them.
-- Excel did not run on my laptop, so I used Excel for the web.
 
 ## Limits
 
